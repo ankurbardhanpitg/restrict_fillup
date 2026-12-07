@@ -1,0 +1,12 @@
+{
+  "alice": {
+    "password": "alice123",
+    "name": "Alice Johnson",
+    "role": "Admin"
+  },
+  "bob": {
+    "password": "bob123",
+    "name": "Bob Smith",
+    "role": "User"
+  }
+}
