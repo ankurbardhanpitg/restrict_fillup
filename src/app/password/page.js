@@ -18,7 +18,7 @@ export default async function PasswordPage() {
     redirect("/");
   }
 
-  const challenge = issueTypingChallenge();
+  const challenge = await issueTypingChallenge();
 
   return (
     <>

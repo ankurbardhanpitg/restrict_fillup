@@ -34,7 +34,11 @@ export function Step1Form({ challenge }) {
           name="user_id"
           required
           autoFocus
-          autoComplete="username"
+          autoComplete="off"
+          readOnly
+          data-lpignore="true"
+          data-1p-ignore="true"
+          data-form-type="other"
         />
         <button type="submit" id="next">
           Next

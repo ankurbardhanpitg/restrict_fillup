@@ -34,7 +34,11 @@ export function PasswordForm({ challenge }) {
           name="password"
           required
           autoFocus
-          autoComplete="current-password"
+          autoComplete="off"
+          readOnly
+          data-lpignore="true"
+          data-1p-ignore="true"
+          data-form-type="other"
         />
         <button type="submit" id="login">
           Login

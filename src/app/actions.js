@@ -9,7 +9,7 @@ const BLOCKED =
   "Automatic fill blocked. Type the user ID and password manually.";
 
 export async function submitUserId(_prev, formData) {
-  if (!verifyTypingChallenge(formData)) {
+  if (!(await verifyTypingChallenge(formData))) {
     return { error: BLOCKED };
   }
 
@@ -25,7 +25,7 @@ export async function submitUserId(_prev, formData) {
 }
 
 export async function submitPassword(_prev, formData) {
-  if (!verifyTypingChallenge(formData)) {
+  if (!(await verifyTypingChallenge(formData))) {
     return { error: BLOCKED };
   }
 

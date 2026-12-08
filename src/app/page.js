@@ -11,7 +11,7 @@ export default async function Step1Page() {
     redirect("/dashboard");
   }
 
-  const challenge = issueTypingChallenge();
+  const challenge = await issueTypingChallenge();
 
   return (
     <>

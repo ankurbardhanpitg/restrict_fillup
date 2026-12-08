@@ -2,7 +2,7 @@
 
 A Next.js multi-step login demo. Open the URL and enter credentials manually from `data/users.json`.
 
-**Manual entry only:** `next-demo` blocks automated credential fill (Playwright `fill()`, programmatic value sets, paste). A one-time typing challenge is required on the server — AutoFill cannot complete login. Typing by hand still works.
+**Manual entry only:** blocks automated credential fill (Playwright `fill()`, extension/browser autofill, paste, and typical Chrome debugger CDP dumps). Keystroke timing, session-bound one-time challenges, and a client proof gate are required — typing by hand still works.
 
 ## Setup
 
